@@ -95,4 +95,5 @@ Each release lists its own APK SHA-256; the certificate fingerprint stays the sa
 ## Credits and license
 Based on [RadioDroid](https://github.com/segler-alex/RadioDroid) by segler-alex and contributors.
 Station data from [Radio Browser](https://www.radio-browser.info).
+RadioDroid is a trademark of its owners. Radio Arkiv is an unofficial fork and is not affiliated with or endorsed by the RadioDroid project.
 Free software under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html).
